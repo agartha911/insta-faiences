@@ -334,6 +334,18 @@
       "light": "contre-jour lumineux avec halo sur les bords de la pièce",
       "published": true,
       "media_id": "18037640789883430"
+    },
+    {
+      "date": "2026-11-28",
+      "slug": "tasse-fjord",
+      "name": "Tasse Fjord",
+      "file": "posts/2026-11-28-tasse-fjord.jpg",
+      "concept": "beton-brut",
+      "cat": "editorial",
+      "scene": "Dalle et panneaux en béton ciré dans des nuances bleu-ardoise et indigo, lumière zénithale froide ; autour de la tasse, fines baguettes métalliques et plaquettes d'ardoise disposées verticalement pour reprendre les cannelures, galets bleu-gris et mini‑succulentes bleuâtres, plus quelques bougies basses indigo et touches de patine bronze pour écho chromatique.",
+      "angle": "vue plongeante à 45°",
+      "light": "lumière naturelle douce d'une fenêtre latérale",
+      "published": false
     }
   ]
 }
