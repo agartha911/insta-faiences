@@ -347,6 +347,18 @@
       "light": "lumière naturelle douce d'une fenêtre latérale",
       "published": true,
       "media_id": "18110999720253055"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "tasse-expresso-azur",
+      "name": "Tasse Expresso Azur",
+      "file": "posts/2026-11-29-tasse-expresso-azur.jpg",
+      "concept": "eau-vagues",
+      "cat": "nature",
+      "scene": "Mise en scène eau-vagues ton sur ton : la tasse posée sur un rocher lisse bleu-vert, entourée de gouttelettes figées et éclaboussures de verre de mer azur, avec petits galets et mousse aux mêmes nuances nuagées rappelant les effets d’émail de la pièce.",
+      "angle": "vue de dessus à la verticale",
+      "light": "contre-jour lumineux avec halo sur les bords de la pièce",
+      "published": false
     }
   ]
 }
