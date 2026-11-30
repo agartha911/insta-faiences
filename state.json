@@ -371,7 +371,8 @@
       "scene": "Mains de l'artisane tenant délicatement le bouquet devant un plan de travail et un mur habillés de tissus et bocaux en nuances de bleu (du bleu pâle au bleu indigo), tablier en lin bleu et atelier flou derrière ; quelques outils et éclats d'émail bleu foncé ajoutent de la matière. Des fleurs réelles et pétales bleus identiques aux pétales céramiques, parsemés de petites perles blanches imitant les centres nacrés, reprennent visuellement le motif radial autour de la pièce.",
       "angle": "vue de face à hauteur de la pièce",
       "light": "soleil doré de fin de journée, ombres longues",
-      "published": false
+      "published": true,
+      "media_id": "18129026404926909"
     }
   ]
 }
