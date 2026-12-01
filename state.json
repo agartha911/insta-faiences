@@ -373,6 +373,18 @@
       "light": "soleil doré de fin de journée, ombres longues",
       "published": true,
       "media_id": "18129026404926909"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "set-coquelicot",
+      "name": "Set Coquelicot",
+      "file": "posts/2026-12-01-set-coquelicot.jpg",
+      "concept": "studio-arche",
+      "cat": "studio",
+      "scene": "Arche et podium en plâtre teints dans des nuances corail et crème, entourés d’un tapis de coquelicots rouges frais et de pétales épars reprenant exactement le motif peint sur la pièce ; quelques boutons et têtes de pavot aux centres sombres, vases et tissus dans des tons rouge/ocre complètent la composition riche et architecturale.",
+      "angle": "vue de trois-quarts légèrement plongeante",
+      "light": "contre-jour lumineux avec halo sur les bords de la pièce",
+      "published": false
     }
   ]
 }
