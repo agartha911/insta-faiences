@@ -386,6 +386,18 @@
       "light": "contre-jour lumineux avec halo sur les bords de la pièce",
       "published": true,
       "media_id": "18221878276348018"
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "set-aperitif-modulo",
+      "name": "Set apéritif Modulo",
+      "file": "posts/2026-12-03-set-aperitif-modulo.jpg",
+      "concept": "scandinave",
+      "cat": "editorial",
+      "scene": "Coin scandinave ton sur ton : mur sable clair et chêne blanchi, table en bois clair et lumière hivernale douce; nappe en lin écru parsemée de fines stries brunes rappelant les brossages de l'émail, tiges de pampa et petits coasters en bois en forme de croissant disposés autour pour reprendre les motifs demi-lune et la patine brunie de la pièce.",
+      "angle": "vue de face à hauteur de la pièce",
+      "light": "lumière naturelle douce d'une fenêtre latérale",
+      "published": false
     }
   ]
 }
