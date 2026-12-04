@@ -399,6 +399,18 @@
       "light": "lumière naturelle douce d'une fenêtre latérale",
       "published": true,
       "media_id": "18233328643331695"
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "support-a-eponge2",
+      "name": "Support à éponge (ardoise)",
+      "file": "posts/2026-12-04-support-a-eponge2.jpg",
+      "concept": "support-a-eponge2-0",
+      "cat": "assorti",
+      "scene": "Évier en pierre noire posé sur un plan en bois foncé, éclairage tamisé et ambiance moody en nuances d'ardoise et indigo ; autour du support, galets ronds polis, petites billes et coupelles en céramique bleu nuit disposés comme autant de pastilles, rappelant le motif en relief de la pièce.",
+      "angle": "vue de dessus à la verticale",
+      "light": "lumière dure de midi, ombres nettes et graphiques",
+      "published": false
     }
   ]
 }
