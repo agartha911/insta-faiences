@@ -412,6 +412,18 @@
       "light": "lumière dure de midi, ombres nettes et graphiques",
       "published": true,
       "media_id": "17875511610646557"
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "tasse-origine-",
+      "name": "Tasse Folia",
+      "file": "posts/2026-12-05-tasse-origine.jpg",
+      "concept": "table-diner",
+      "cat": "lifestyle",
+      "scene": "Mise en scène table de dîner ton sur ton : nappe en lin rose poudré et vaisselle en nuances plus claires, bougies basses ivoire et verres aux reflets chauds pour une ambiance du soir ; pétales de fleurs roses assortis et petites feuilles sèches disposés autour de la tasse, reprenant et prolongeant ses motifs pétaloïdes.",
+      "angle": "vue plongeante à 45°",
+      "light": "contre-jour lumineux avec halo sur les bords de la pièce",
+      "published": false
     }
   ]
 }
