@@ -425,6 +425,18 @@
       "light": "contre-jour lumineux avec halo sur les bords de la pièce",
       "published": true,
       "media_id": "18029000987926279"
+    },
+    {
+      "date": "2026-12-06",
+      "slug": "set-bleuette",
+      "name": "Set Bleuette",
+      "file": "posts/2026-12-06-set-bleuette.jpg",
+      "concept": "studio-tissu",
+      "cat": "studio",
+      "scene": "Drapé de soie froissée dans des nuances teal (plus claires et plus foncées que les motifs) entourant la tasse, avec de petites fleurs réelles à trois pétales et des pétales éparpillés assortis, quelques rubans et petits objets décoratifs ton sur ton pour souligner les motifs floraux de la pièce.",
+      "angle": "vue de dessus à la verticale",
+      "light": "lumière dure de midi, ombres nettes et graphiques",
+      "published": false
     }
   ]
 }
