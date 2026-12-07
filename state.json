@@ -438,6 +438,18 @@
       "light": "lumière dure de midi, ombres nettes et graphiques",
       "published": true,
       "media_id": "18120974513081064"
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "tasse-coquelicot",
+      "name": "Tasse Coquelicot",
+      "file": "posts/2026-12-07-tasse-coquelicot.jpg",
+      "concept": "terracotta",
+      "cat": "editorial",
+      "scene": "Fond chaleureux en terre cuite (mur et sol) aux nuances plus claires et plus foncées que la tasse, soleil couchant et ombres longues ; autour de la tasse, véritables coquelicots rouges et quelques pétales éparpillés sur la terre cuite, petits pots en argile assortis et textures de pierre et poudre d'argile qui reprennent les motifs floraux peintes.",
+      "angle": "vue de trois-quarts légèrement plongeante",
+      "light": "lumière diffuse de ciel couvert",
+      "published": false
     }
   ]
 }
