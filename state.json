@@ -451,6 +451,18 @@
       "light": "lumière diffuse de ciel couvert",
       "published": true,
       "media_id": "18176798998479691"
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "fleur-rose-et-blanche",
+      "name": "Fleur en céramique Rose Et Blanche",
+      "file": "posts/2026-12-08-fleur-rose-et-blanche.jpg",
+      "concept": "champ-fleurs",
+      "cat": "nature",
+      "scene": "Muret en pierre aux tons rose poudré devant un champ flou de petites marguerites roses, avec pétales et fleurs assorties éparpillés autour du vase pour reprendre le motif de la pièce; lumière dorée de fin de journée caressant les corolles et créant des nuances ton sur ton légèrement plus claires et plus foncées.",
+      "angle": "vue plongeante à 45°",
+      "light": "contre-jour lumineux avec halo sur les bords de la pièce",
+      "published": false
     }
   ]
 }
